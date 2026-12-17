@@ -1,0 +1,127 @@
+{
+  "nome": "Leonardo Brito",
+  "titulo": "Desenvolvedor Full Stack",
+  "frase": "Sistemas para a operação: estoque, qualidade, segurança e frota.",
+  "selo": "PORTFÓLIO",
+  "rodape": "github.com/leonardo22dev",
+  "carimbo": {
+    "desenho": "PERFIL-001",
+    "escala": "1:1",
+    "folha": "01/01",
+    "revisao": "2026"
+  },
+  "sobre": [
+    "Sou desenvolvedor full stack e trabalho num grupo de engenharia. Quase tudo que eu faço nasce de um problema que alguém me conta no corredor — uma planilha que ninguém mais consegue manter, um talão de papel carbonado, uma troca de EPI anotada de memória.",
+    "Os sistemas abaixo estão em uso de verdade, cada um na sua operação. Os cartões com link abrem uma demonstração com dados fictícios; os outros rodam em rede interna e não têm versão pública."
+  ],
+  "tecnologias": [
+    "Python",
+    "Flask",
+    "SQLite",
+    "PostgreSQL",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "Supabase",
+    "PWA",
+    "Git"
+  ],
+  "projetos": [
+    {
+      "nome": "Controle de EPI",
+      "descricao": "Entrega de EPI com baixa de estoque, confirmação de recebimento por digital, PIN ou rosto, ficha de NR-06 em PDF e alerta de troca por vencimento.",
+      "tags": [
+        "Python",
+        "Flask",
+        "SQLite"
+      ],
+      "link": "",
+      "acesso": ""
+    },
+    {
+      "nome": "Mizuho OS",
+      "descricao": "Ordens de serviço de auto elétrica preenchidas no celular ao lado do carro: itens, valores, histórico por placa e PDF no formato do talão.",
+      "tags": [
+        "Next.js",
+        "Supabase",
+        "Tailwind"
+      ],
+      "link": "https://autoeletricamizuho.vercel.app",
+      "acesso": ""
+    },
+    {
+      "nome": "Rota Escolar",
+      "descricao": "Gestão de transporte escolar com contrato assinado pelo responsável no próprio celular — sem imprimir, sem entregar, sem esperar voltar.",
+      "tags": [
+        "Flask",
+        "PostgreSQL",
+        "PWA"
+      ],
+      "link": "https://vanteste.vercel.app",
+      "acesso": ""
+    },
+    {
+      "nome": "Gestão de Licitações",
+      "descricao": "Oportunidades, prazos e exigências de edital em agenda e quadro Kanban, com certidões da empresa e envio de documentos por e-mail.",
+      "tags": [
+        "Python",
+        "Flask",
+        "SQLite"
+      ],
+      "link": "",
+      "acesso": ""
+    },
+    {
+      "nome": "Produção — Pintura",
+      "descricao": "Banco de horas, atestados e controle de veículos por leitura de QR Code, com planejado contra realizado da pintura por contrato.",
+      "tags": [
+        "Python",
+        "Flask",
+        "SQLite"
+      ],
+      "link": "",
+      "acesso": ""
+    },
+    {
+      "nome": "ARJ Conceito",
+      "descricao": "Vitrine de e-commerce de moda masculina, com catálogo, sacola e os tokens de design todos num arquivo só.",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Vite"
+      ],
+      "link": "https://arj-store-theta.vercel.app",
+      "acesso": ""
+    }
+  ],
+  "contatos": [
+    {
+      "rotulo": "LinkedIn",
+      "link": ""
+    },
+    {
+      "rotulo": "E-mail",
+      "link": ""
+    }
+  ],
+  "secoes": {
+    "sobre": "SOBRE MIM",
+    "tecnologias": "TECNOLOGIAS",
+    "projetos": "PROJETOS",
+    "contatos": "CONTATO"
+  },
+  "textoBotaoProjeto": "ABRIR DEMONSTRAÇÃO",
+  "textoSemLink": "REDE INTERNA",
+  "cores": {
+    "destaque": "#3ad9e0",
+    "fundo": "#080e15",
+    "painel": "#0d1824",
+    "borda": "#1b3346",
+    "texto": "#dfe9f2",
+    "suave": "#7a93a8",
+    "linha": "#2b5570",
+    "grade": "#132637"
+  }
+}

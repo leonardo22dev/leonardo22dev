@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 138" width="1200" height="138" role="img" aria-label="Python, Flask, SQLite, PostgreSQL, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Supabase, PWA, Git">
+<defs><pattern id="tc-fina" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#132637" stroke-width="1"/></pattern>
+  <pattern id="tc-grossa" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#132637" stroke-width="1.7"/></pattern></defs>
+<rect x=".9" y=".9" width="1198.2" height="136.2" rx="12" fill="#0d1824" stroke="#1b3346" stroke-width="1.8"/>
+<rect x=".9" y=".9" width="1198.2" height="136.2" rx="12" fill="url(#tc-fina)"/>
+<rect x="26" y="24" width="93" height="40" rx="3" fill="#080e15" stroke="#1b3346" stroke-width="1.4"/>
+    <rect x="26" y="24" width="3" height="40" rx="1.5" fill="#3ad9e0"/>
+    <text x="74" y="51" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#dfe9f2">Python</text><rect x="129" y="24" width="83" height="40" rx="3" fill="#080e15" stroke="#1b3346" stroke-width="1.4"/>
+    <rect x="129" y="24" width="3" height="40" rx="1.5" fill="#3ad9e0"/>
+    <text x="172" y="51" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#dfe9f2">Flask</text><rect x="222" y="24" width="93" height="40" rx="3" fill="#080e15" stroke="#1b3346" stroke-width="1.4"/>
+    <rect x="222" y="24" width="3" height="40" rx="1.5" fill="#3ad9e0"/>
+    <text x="270" y="51" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#dfe9f2">SQLite</text><rect x="325" y="24" width="135" height="40" rx="3" fill="#080e15" stroke="#1b3346" stroke-width="1.4"/>
+    <rect x="325" y="24" width="3" height="40" rx="1.5" fill="#3ad9e0"/>
+    <text x="394" y="51" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#dfe9f2">PostgreSQL</text><rect x="470" y="24" width="135" height="40" rx="3" fill="#080e15" stroke="#1b3346" stroke-width="1.4"/>
+    <rect x="470" y="24" width="3" height="40" rx="1.5" fill="#3ad9e0"/>
+    <text x="539" y="51" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#dfe9f2">JavaScript</text><rect x="615" y="24" width="135" height="40" rx="3" fill="#080e15" stroke="#1b3346" stroke-width="1.4"/>
+    <rect x="615" y="24" width="3" height="40" rx="1.5" fill="#3ad9e0"/>
+    <text x="684" y="51" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#dfe9f2">TypeScript</text><rect x="760" y="24" width="83" height="40" rx="3" fill="#080e15" stroke="#1b3346" stroke-width="1.4"/>
+    <rect x="760" y="24" width="3" height="40" rx="1.5" fill="#3ad9e0"/>
+    <text x="803" y="51" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#dfe9f2">React</text><rect x="853" y="24" width="104" height="40" rx="3" fill="#080e15" stroke="#1b3346" stroke-width="1.4"/>
+    <rect x="853" y="24" width="3" height="40" rx="1.5" fill="#3ad9e0"/>
+    <text x="906.5" y="51" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#dfe9f2">Next.js</text><rect x="967" y="24" width="156" height="40" rx="3" fill="#080e15" stroke="#1b3346" stroke-width="1.4"/>
+    <rect x="967" y="24" width="3" height="40" rx="1.5" fill="#3ad9e0"/>
+    <text x="1046.5" y="51" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#dfe9f2">Tailwind CSS</text><rect x="26" y="74" width="114" height="40" rx="3" fill="#080e15" stroke="#1b3346" stroke-width="1.4"/>
+    <rect x="26" y="74" width="3" height="40" rx="1.5" fill="#3ad9e0"/>
+    <text x="84.5" y="101" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#dfe9f2">Supabase</text><rect x="150" y="74" width="62" height="40" rx="3" fill="#080e15" stroke="#1b3346" stroke-width="1.4"/>
+    <rect x="150" y="74" width="3" height="40" rx="1.5" fill="#3ad9e0"/>
+    <text x="182.5" y="101" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#dfe9f2">PWA</text><rect x="222" y="74" width="62" height="40" rx="3" fill="#080e15" stroke="#1b3346" stroke-width="1.4"/>
+    <rect x="222" y="74" width="3" height="40" rx="1.5" fill="#3ad9e0"/>
+    <text x="254.5" y="101" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#dfe9f2">Git</text></svg>

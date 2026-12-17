@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="SOBRE MIM">
+<defs><pattern id="sc1-fina" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#132637" stroke-width="1"/></pattern>
+  <pattern id="sc1-grossa" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#132637" stroke-width="1.7"/></pattern></defs>
+<rect x=".9" y=".9" width="1198.2" height="82.2" rx="12" fill="#0d1824" stroke="#1b3346" stroke-width="1.8"/>
+<rect x=".9" y=".9" width="1198.2" height="82.2" rx="12" fill="url(#sc1-fina)"/>
+<rect x="20" y="15" width="54" height="54" rx="4" fill="#080e15" stroke="#3ad9e0" stroke-width="1.6"/>
+<text x="47" y="55" text-anchor="middle" font-family="'Arial Narrow','Liberation Sans Narrow','Franklin Gothic Medium',Impact,sans-serif" font-size="34" fill="#3ad9e0">01</text>
+<line x1="90" y1="16" x2="90" y2="68" stroke="#1b3346" stroke-width="1.4" stroke-dasharray="4 5"/>
+<text x="110" y="54" font-family="'Arial Narrow','Liberation Sans Narrow','Franklin Gothic Medium',Impact,sans-serif" font-size="40" letter-spacing="2.5" fill="#dfe9f2">SOBRE MIM</text>
+<rect x="968 " y="38" width="42" height="6" rx="1" fill="#3ad9e0" opacity="1"/><rect x="1018 " y="38" width="42" height="6" rx="1" fill="#1b3346" opacity="0.85"/><rect x="1068 " y="38" width="42" height="6" rx="1" fill="#1b3346" opacity="0.85"/><rect x="1118 " y="38" width="42" height="6" rx="1" fill="#1b3346" opacity="0.85"/>
+<text x="1172" y="46" text-anchor="end" font-family="'Consolas','DejaVu Sans Mono','Courier New',monospace" font-size="12" letter-spacing="2" fill="#7a93a8">01/04</text>
+</svg>
