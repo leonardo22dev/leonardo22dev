@@ -58,3 +58,18 @@ mexa nelas só se quiser o fundo mais ou menos marcado.
 Num repositório **público** com o mesmo nome da sua conta — `leonardo22dev` —
 e o `README.md` na raiz. É assim que o GitHub mostra o arquivo na página do
 perfil. Em repositório com outro nome, não aparece.
+
+## Atenção na hora de dar push
+
+Esta máquina tem **duas contas do GitHub** logadas no `gh`: `flashengenharia`
+(a que fica ativa no dia a dia) e `leonardo22dev` (a dona deste repositório).
+O `git push` usa a conta que estiver **ativa** no momento — então, antes de
+subir qualquer mudança daqui:
+
+```bash
+gh auth switch --user leonardo22dev
+git push
+gh auth switch --user flashengenharia
+```
+
+Se esquecer do primeiro comando, o push é recusado por falta de permissão.
